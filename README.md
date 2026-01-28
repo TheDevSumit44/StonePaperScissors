@@ -149,7 +149,6 @@ Potential improvements for future versions:
 **Sumit**
 
 - GitHub: [@thedevsumit44](https://github.com/thedevsumit44)
-- Website: [thedevsumit44.github.io](https://thedevsumit44.github.io)
 - Project Demo: [Play Game](https://thedevsumit44.github.io/StonePaperScissors/)
 
 ---
